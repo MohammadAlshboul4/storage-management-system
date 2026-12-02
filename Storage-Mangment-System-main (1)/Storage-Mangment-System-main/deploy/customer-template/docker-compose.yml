@@ -1,0 +1,100 @@
+# Isolated per-customer production stack (Caddy + Erp.Api + SQL Server 2022 Express)
+# Copy this folder to the customer VPS, copy .env.example -> .env and secrets.example/ -> secrets/,
+# populate real credentials outside Git, then run: docker compose up -d --build
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Express"
+      MSSQL_SA_PASSWORD_FILE: /run/secrets/sql_sa_password
+      TZ: "UTC"
+    volumes:
+      - sql_data:/var/opt/mssql
+      - sql_backups:/var/opt/mssql/backup
+    secrets:
+      - sql_sa_password
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$(cat /run/secrets/sql_sa_password)\" -C -Q \"SELECT 1\" || exit 1"
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    networks:
+      - erp_internal
+
+  api:
+    build:
+      context: ../../backend
+      dockerfile: Erp.Api/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        export ConnectionStrings__Default="$$(cat /run/secrets/db_connection_string)"
+        exec dotnet Erp.Api.dll
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Production}
+      FrontendUrl: ${FRONTEND_URL:-https://app.example.com}
+      Storage__InvoicesPath: /app/storage/invoices
+    volumes:
+      - invoice_files:/app/storage/invoices
+      - api_logs:/app/logs
+    secrets:
+      - db_connection_string
+      - firebase_service_account
+      - gemini_api_key
+      - data_protection_key
+    networks:
+      - erp_internal
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      API_DOMAIN: ${API_DOMAIN:-api.example.com}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      - erp_internal
+
+secrets:
+  sql_sa_password:
+    file: ./secrets/sql_sa_password.txt
+  db_connection_string:
+    file: ./secrets/db_connection_string.txt
+  firebase_service_account:
+    file: ./secrets/firebase_service_account.json
+  gemini_api_key:
+    file: ./secrets/gemini_api_key.txt
+  data_protection_key:
+    file: ./secrets/data_protection_key.txt
+
+volumes:
+  sql_data:
+  sql_backups:
+  invoice_files:
+  api_logs:
+  caddy_data:
+  caddy_config:
+
+networks:
+  erp_internal:
+    driver: bridge

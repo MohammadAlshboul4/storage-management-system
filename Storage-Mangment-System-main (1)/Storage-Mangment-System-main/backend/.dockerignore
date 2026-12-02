@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/.vs/
+**/TestResults/
+**/logs/
+Erp.Tests/
+docker-compose*.yml
+.git/
+*.user
+*.suo
+*.log

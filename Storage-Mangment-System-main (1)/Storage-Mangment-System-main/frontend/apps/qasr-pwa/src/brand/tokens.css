@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  /* Warm daylight neutral ramp (bright bakery floor, zero glare) */
+  --color-canvas: #f8f7f4;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f2f0eb;
+  --color-surface-hover: #eae7e0;
+
+  /* Three text roles only (primary, secondary, muted) */
+  --color-ink: #1c1917;
+  --color-ink-secondary: #44403c;
+  --color-muted: #78716c;
+
+  /* Quiet hairline borders (~8% ink) */
+  --color-border-default: #e5e2dc;
+  --color-border-strong: #d0cbc2;
+
+  /* Single warm brand accent (>= 4.5:1 contrast with white text) */
+  --color-brand-primary: #9a3412;
+  --color-brand-primary-hover: #7c2d12;
+  --color-brand-primary-soft: #fff3eb;
+
+  /* Toned semantic status colors */
+  --color-status-success: #166534;
+  --color-status-success-bg: #eef7f1;
+  --color-status-warning: #92400e;
+  --color-status-warning-bg: #fef7e6;
+  --color-status-danger: #991b1b;
+  --color-status-danger-bg: #fdf0f0;
+
+  /* Typography */
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    letter-spacing: 0;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Arabic never uses faux italics or letter-spacing */
+  em,
+  i {
+    font-style: normal;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+}
+
+.font-numeric {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+[dir="rtl"] .icon-directional {
+  transform: scaleX(-1);
+}

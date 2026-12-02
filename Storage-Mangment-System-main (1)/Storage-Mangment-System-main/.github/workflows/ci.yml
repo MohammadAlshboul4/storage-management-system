@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  security:
+    name: Secret Scanning (Gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks (open-source MIT CLI — free on personal & org private repos)
+        run: docker run --rm -v "${{ github.workspace }}:/repo" zricethezav/gitleaks:latest detect --source="/repo" --verbose --redact
+
+  backend:
+    name: Backend (.NET 10)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: backend/global.json
+
+      - name: Restore local dotnet tools (dotnet-ef)
+        run: dotnet tool restore
+
+      - name: Restore NuGet packages (locked mode + NuGetAudit)
+        run: dotnet restore Erp.slnx --locked-mode
+
+      - name: Build (Roslyn Analyzers + Code Style)
+        run: dotnet build Erp.slnx --no-restore --configuration Release
+
+      - name: Verify formatting (dotnet format)
+        run: dotnet format Erp.slnx --verify-no-changes --no-restore
+
+      - name: Run tests
+        run: dotnet test Erp.slnx --no-build --configuration Release --verbosity normal
+
+      - name: Verify no pending EF Core model changes
+        run: dotnet ef migrations has-pending-model-changes --project Erp.Core --startup-project Erp.Api --no-build --configuration Release
+
+      # Verifies the Linux production container image builds cleanly for Contabo.
+      - name: Verify Erp.Api Linux Docker image builds
+        working-directory: .
+        run: docker build -f backend/Erp.Api/Dockerfile -t erp-api:ci backend
+
+  frontend:
+    name: Frontend (pnpm + React 19)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v5
+        with:
+          version: 12.23.0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile
+
+      - name: Build @erp/sdk (generates dist/ types for qasr-pwa)
+        run: pnpm --filter @erp/sdk build
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Lint (ADR-0005 & ADR-0007 guardrails)
+        run: pnpm lint
+
+      - name: Dead-code check (Knip)
+        run: pnpm knip
+
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Install Playwright Chromium
+        run: pnpm --filter @erp/qasr-pwa exec playwright install --with-deps chromium
+
+      - name: Tablet RTL E2E (MSW)
+        run: pnpm test:e2e
+
+      - name: Build
+        run: pnpm build

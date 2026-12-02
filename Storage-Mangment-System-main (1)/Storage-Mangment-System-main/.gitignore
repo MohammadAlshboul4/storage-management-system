@@ -1,0 +1,38 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+.pnpm-store/
+playwright-report/
+test-results/
+coverage/
+
+# Secrets & Environment (never commit real secrets)
+.env
+.env.local
+.env.*.local
+deploy/**/secrets/
+*.pfx
+*.key
+*.pem
+*firebase*adminsdk*.json
+appsettings.Local.json
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Local learning notes (/teach)
+.scratch/learning/
