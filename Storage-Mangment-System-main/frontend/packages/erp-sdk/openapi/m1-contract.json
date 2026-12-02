@@ -1,0 +1,172 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Erp.Api",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/settings/bootstrap": {
+      "get": {
+        "operationId": "GetBootstrapSettings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BootstrapResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/units": {
+      "get": {
+        "operationId": "ListUnits",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UnitDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "CreateUnit",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateUnitRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnitDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SystemSettingsDto": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "companyName",
+          "currencyCode",
+          "currencyDecimals",
+          "workshopLabel",
+          "showroomLabel",
+          "backEntryWindowHours",
+          "wasteThresholdPercent",
+          "featureFlags",
+          "logoUrl"
+        ],
+        "properties": {
+          "companyName": { "type": "string" },
+          "currencyCode": { "type": "string" },
+          "currencyDecimals": { "type": "integer", "format": "int32" },
+          "workshopLabel": { "type": "string" },
+          "showroomLabel": { "type": "string" },
+          "backEntryWindowHours": { "type": "integer", "format": "int32" },
+          "wasteThresholdPercent": { "type": "number", "format": "double" },
+          "featureFlags": {
+            "type": "object",
+            "additionalProperties": { "type": "boolean" }
+          },
+          "logoUrl": { "type": ["string", "null"] }
+        }
+      },
+      "BootstrapResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["settings", "serverTimeUtc"],
+        "properties": {
+          "settings": { "$ref": "#/components/schemas/SystemSettingsDto" },
+          "serverTimeUtc": { "type": "string", "format": "date-time" }
+        }
+      },
+      "UnitDto": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "symbol", "isActive"],
+        "properties": {
+          "id": { "type": "integer", "format": "int32" },
+          "name": { "type": "string" },
+          "symbol": { "type": "string" },
+          "isActive": { "type": "boolean" }
+        }
+      },
+      "CreateUnitRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "symbol"],
+        "properties": {
+          "name": { "type": "string" },
+          "symbol": { "type": "string" }
+        }
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "type": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "status": { "type": ["integer", "null"], "format": "int32" },
+          "detail": { "type": ["string", "null"] },
+          "instance": { "type": ["string", "null"] },
+          "code": { "type": ["string", "null"] },
+          "errors": {
+            "type": ["object", "null"],
+            "additionalProperties": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "D:\\storage management\\backend\\global.json": {
+    "mtime": 1796040650.794713,
+    "ast_hash": "cdb364807ae5e600faf939c8538e4fd6",
+    "semantic_hash": "cdb364807ae5e600faf939c8538e4fd6"
+  },
+  "D:\\storage management\\backend\\.config\\dotnet-tools.json": {
+    "mtime": 1796040650.7849095,
+    "ast_hash": "68e9efbb6481fa759299409948ecdd31",
+    "semantic_hash": "68e9efbb6481fa759299409948ecdd31"
+  },
+  "D:\\storage management\\backend\\Erp.Api\\appsettings.Development.json": {
+    "mtime": 1796040650.7880688,
+    "ast_hash": "6cee323888baa90a30d2679b375c40a7",
+    "semantic_hash": "6cee323888baa90a30d2679b375c40a7"
+  },
+  "D:\\storage management\\backend\\Erp.Api\\appsettings.json": {
+    "mtime": 1796040650.7885883,
+    "ast_hash": "edc6008c985d821049c509ee5b241d35",
+    "semantic_hash": "edc6008c985d821049c509ee5b241d35"
+  },
+  "D:\\storage management\\backend\\Erp.Api\\packages.lock.json": {
+    "mtime": 1796040650.7894177,
+    "ast_hash": "730c2cf415f601380f4ac474c3256220",
+    "semantic_hash": "730c2cf415f601380f4ac474c3256220"
+  },
+  "D:\\storage management\\backend\\Erp.Api\\Program.cs": {
+    "mtime": 1796040650.7870257,
+    "ast_hash": "1c8124c9bccffbd729df25984bc5c9a1",
+    "semantic_hash": "1c8124c9bccffbd729df25984bc5c9a1"
+  },
+  "D:\\storage management\\backend\\Erp.Api\\Properties\\launchSettings.json": {
+    "mtime": 1796040650.7875516,
+    "ast_hash": "fa97acf3372f3f87295462c6410f1319",
+    "semantic_hash": "fa97acf3372f3f87295462c6410f1319"
+  },
+  "D:\\storage management\\backend\\Erp.Core\\CoreServiceRegistration.cs": {
+    "mtime": 1796040650.7899456,
+    "ast_hash": "7a1eefa2951669aea68108cedf52895c",
+    "semantic_hash": "7a1eefa2951669aea68108cedf52895c"
+  },
+  "D:\\storage management\\backend\\Erp.Core\\packages.lock.json": {
+    "mtime": 1796040650.7910016,
+    "ast_hash": "5b3bb7640b996934b9db62d2dd573cca",
+    "semantic_hash": "5b3bb7640b996934b9db62d2dd573cca"
+  },
+  "D:\\storage management\\backend\\Erp.Tests\\packages.lock.json": {
+    "mtime": 1796040650.7931404,
+    "ast_hash": "ece59237dfa4614d7f3782fb5aa50a82",
+    "semantic_hash": "ece59237dfa4614d7f3782fb5aa50a82"
+  },
+  "D:\\storage management\\backend\\Erp.Tests\\SmokeTests.cs": {
+    "mtime": 1796040650.79261,
+    "ast_hash": "feae1e5354796d3349a750321f484e32",
+    "semantic_hash": "feae1e5354796d3349a750321f484e32"
+  },
+  "D:\\storage management\\frontend\\eslint.config.mjs": {
+    "mtime": 1796041348.5145512,
+    "ast_hash": "19f7cf9580a9f9aabc88c1035950759c",
+    "semantic_hash": "19f7cf9580a9f9aabc88c1035950759c"
+  },
+  "D:\\storage management\\frontend\\knip.json": {
+    "mtime": 1796035349.1783867,
+    "ast_hash": "ea1204d4f9dd46ce1c1405d2884f588f",
+    "semantic_hash": "ea1204d4f9dd46ce1c1405d2884f588f"
+  },
+  "D:\\storage management\\frontend\\package.json": {
+    "mtime": 1796040855.7337906,
+    "ast_hash": "4ac847be6b097068c69503cc7734b480",
+    "semantic_hash": "4ac847be6b097068c69503cc7734b480"
+  },
+  "D:\\storage management\\frontend\\tsconfig.base.json": {
+    "mtime": 1796035073.9176066,
+    "ast_hash": "f1df0be8c7f32383ba1ffea8aa7199f8",
+    "semantic_hash": "f1df0be8c7f32383ba1ffea8aa7199f8"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\package.json": {
+    "mtime": 1796041551.9251318,
+    "ast_hash": "4e34b70e3d1eb5694baa41dfa77c0560",
+    "semantic_hash": "4e34b70e3d1eb5694baa41dfa77c0560"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\tsconfig.json": {
+    "mtime": 1796035114.5802734,
+    "ast_hash": "4c1618a8b818470cdfade00aff704f56",
+    "semantic_hash": "4c1618a8b818470cdfade00aff704f56"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\vite.config.ts": {
+    "mtime": 1796035115.658613,
+    "ast_hash": "a9a52123d0be72a153eab5c3faf64f51",
+    "semantic_hash": "a9a52123d0be72a153eab5c3faf64f51"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\vitest.config.ts": {
+    "mtime": 1796035317.0916386,
+    "ast_hash": "c48318fefc627ebb1404f49b40215d26",
+    "semantic_hash": "c48318fefc627ebb1404f49b40215d26"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\main.tsx": {
+    "mtime": 1796040964.9481506,
+    "ast_hash": "26549f382cd22bd65d4aee14bbe100e4",
+    "semantic_hash": "26549f382cd22bd65d4aee14bbe100e4"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\app\\App.test.tsx": {
+    "mtime": 1796035122.640833,
+    "ast_hash": "43d223a0420f042082a7775a0237e362",
+    "semantic_hash": "43d223a0420f042082a7775a0237e362"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\app\\App.tsx": {
+    "mtime": 1796041524.667626,
+    "ast_hash": "fd8ec0a59462c4a5f2eee53c15a3446b",
+    "semantic_hash": "fd8ec0a59462c4a5f2eee53c15a3446b"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\app\\DevUiKitPage.tsx": {
+    "mtime": 1796041523.3767755,
+    "ast_hash": "7f31d9767fcfc2ae613d70eb14e9c603",
+    "semantic_hash": "7f31d9767fcfc2ae613d70eb14e9c603"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\brand\\brand-config.ts": {
+    "mtime": 1796035119.5976398,
+    "ast_hash": "e8081853a071e0eff540e835ba9bd407",
+    "semantic_hash": "e8081853a071e0eff540e835ba9bd407"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\mocks\\browser.ts": {
+    "mtime": 1796041014.4530108,
+    "ast_hash": "5f37e271ef9318fb716b22fa47f80c92",
+    "semantic_hash": "5f37e271ef9318fb716b22fa47f80c92"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\mocks\\handlers.test.ts": {
+    "mtime": 1796041013.4091744,
+    "ast_hash": "11e7a66e34b6bc4995d936b5d559274b",
+    "semantic_hash": "11e7a66e34b6bc4995d936b5d559274b"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\mocks\\handlers.ts": {
+    "mtime": 1796040961.4946795,
+    "ast_hash": "f50333ea54aba289b42dcf64d0d11000",
+    "semantic_hash": "f50333ea54aba289b42dcf64d0d11000"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\ui-kit.test.tsx": {
+    "mtime": 1796041525.756994,
+    "ast_hash": "2f9e10c91e082fe59b8de5a693c047a7",
+    "semantic_hash": "2f9e10c91e082fe59b8de5a693c047a7"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\erp\\index.ts": {
+    "mtime": 1796041581.2325082,
+    "ast_hash": "c4cdf140ca07242e9460db63bc3c05f5",
+    "semantic_hash": "c4cdf140ca07242e9460db63bc3c05f5"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\erp\\Money.tsx": {
+    "mtime": 1796041582.1453173,
+    "ast_hash": "97c67ff6851ea650ff800336ff9a9009",
+    "semantic_hash": "97c67ff6851ea650ff800336ff9a9009"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\erp\\Quantity.tsx": {
+    "mtime": 1796041582.8864422,
+    "ast_hash": "935cdbb2f68175c34c93543f1e73e2ef",
+    "semantic_hash": "935cdbb2f68175c34c93543f1e73e2ef"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\patterns\\DataView.tsx": {
+    "mtime": 1796041587.639627,
+    "ast_hash": "e138471da0f88889b1f4f5e45144c3f2",
+    "semantic_hash": "e138471da0f88889b1f4f5e45144c3f2"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\patterns\\ErpDataTable.tsx": {
+    "mtime": 1796041588.389476,
+    "ast_hash": "8401d630356f20a75e56dbe797139654",
+    "semantic_hash": "8401d630356f20a75e56dbe797139654"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\patterns\\FormField.tsx": {
+    "mtime": 1796041589.2286928,
+    "ast_hash": "0d53f08c7350d51ae3688140bde078d0",
+    "semantic_hash": "0d53f08c7350d51ae3688140bde078d0"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\patterns\\index.ts": {
+    "mtime": 1796041580.4657545,
+    "ast_hash": "f218a8baceaebe9184617e57a4945291",
+    "semantic_hash": "f218a8baceaebe9184617e57a4945291"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\patterns\\PageShell.tsx": {
+    "mtime": 1796041590.0407226,
+    "ast_hash": "b51e50b59dab41a8d6b3658eea6d64bb",
+    "semantic_hash": "b51e50b59dab41a8d6b3658eea6d64bb"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Badge.tsx": {
+    "mtime": 1796041393.3104572,
+    "ast_hash": "4e3ef0f4c77122fd44402d8b4002e39a",
+    "semantic_hash": "4e3ef0f4c77122fd44402d8b4002e39a"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Button.tsx": {
+    "mtime": 1796041583.6587317,
+    "ast_hash": "d335499269a49ba3f3978095dfa7a79d",
+    "semantic_hash": "d335499269a49ba3f3978095dfa7a79d"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\cn.ts": {
+    "mtime": 1796041390.795856,
+    "ast_hash": "a201fb9f1c5fefe41b771aa8d7f99957",
+    "semantic_hash": "a201fb9f1c5fefe41b771aa8d7f99957"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Dialog.tsx": {
+    "mtime": 1796041585.1603198,
+    "ast_hash": "2cb2b3b13aea62174a454f1a8117fbe8",
+    "semantic_hash": "2cb2b3b13aea62174a454f1a8117fbe8"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\index.ts": {
+    "mtime": 1796041579.5959694,
+    "ast_hash": "46fde301cfeb1f7629d0fdb9468f50e9",
+    "semantic_hash": "46fde301cfeb1f7629d0fdb9468f50e9"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Input.tsx": {
+    "mtime": 1796041584.4162889,
+    "ast_hash": "c2c7193b26e40f49f26983ce73094c83",
+    "semantic_hash": "c2c7193b26e40f49f26983ce73094c83"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Sheet.tsx": {
+    "mtime": 1796041586.124513,
+    "ast_hash": "2e12d26d0fc948c244b1a8dff5acac48",
+    "semantic_hash": "2e12d26d0fc948c244b1a8dff5acac48"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Skeleton.tsx": {
+    "mtime": 1796041394.2476377,
+    "ast_hash": "741a99d09ce6ca7ea4a390f454d5519f",
+    "semantic_hash": "741a99d09ce6ca7ea4a390f454d5519f"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Table.tsx": {
+    "mtime": 1796041395.0296085,
+    "ast_hash": "8d6c1bf60ad322dc93fe29cb9a5b4e1c",
+    "semantic_hash": "8d6c1bf60ad322dc93fe29cb9a5b4e1c"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\src\\ui\\primitives\\Toast.tsx": {
+    "mtime": 1796041586.8681061,
+    "ast_hash": "d121be3f5826eea5e25b1b950f81dad8",
+    "semantic_hash": "d121be3f5826eea5e25b1b950f81dad8"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\package.json": {
+    "mtime": 1796041118.0233963,
+    "ast_hash": "066e7cb733e246c58c821db379500b8c",
+    "semantic_hash": "066e7cb733e246c58c821db379500b8c"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\tsconfig.build.json": {
+    "mtime": 1796035078.9176352,
+    "ast_hash": "24dbd500ed0dd50b294f6b3878118f5a",
+    "semantic_hash": "24dbd500ed0dd50b294f6b3878118f5a"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\tsconfig.json": {
+    "mtime": 1796035077.8418653,
+    "ast_hash": "6e4f2dc27e0f79b2677390785d3cf0cf",
+    "semantic_hash": "6e4f2dc27e0f79b2677390785d3cf0cf"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\vitest.config.ts": {
+    "mtime": 1796035079.72061,
+    "ast_hash": "87ccba62dfdfa1ff70c36f817875e8d2",
+    "semantic_hash": "87ccba62dfdfa1ff70c36f817875e8d2"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\openapi\\m1-contract.json": {
+    "mtime": 1796040837.989849,
+    "ast_hash": "f9824376d419031e3c9cd0827783adda",
+    "semantic_hash": "f9824376d419031e3c9cd0827783adda"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\index.test.ts": {
+    "mtime": 1796041011.2859743,
+    "ast_hash": "34d345d6d3bdb97ad4e3f9e5c04ecda1",
+    "semantic_hash": "34d345d6d3bdb97ad4e3f9e5c04ecda1"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\index.ts": {
+    "mtime": 1796040885.0117488,
+    "ast_hash": "68abeaa934fc299ffade6eaf4ba70e98",
+    "semantic_hash": "68abeaa934fc299ffade6eaf4ba70e98"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\clock\\server-clock.test.ts": {
+    "mtime": 1796040923.0813324,
+    "ast_hash": "d3850fe8e313e4a917b00dba361e8e7a",
+    "semantic_hash": "d3850fe8e313e4a917b00dba361e8e7a"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\clock\\server-clock.ts": {
+    "mtime": 1796040844.0182655,
+    "ast_hash": "dc01aa01ffc3f91c245f229f3c5569e9",
+    "semantic_hash": "dc01aa01ffc3f91c245f229f3c5569e9"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\domain\\normalize-arabic.test.ts": {
+    "mtime": 1796040921.8584983,
+    "ast_hash": "2092734f25bf5674c847db4eecaa6076",
+    "semantic_hash": "2092734f25bf5674c847db4eecaa6076"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\domain\\normalize-arabic.ts": {
+    "mtime": 1796040839.2147095,
+    "ast_hash": "f1e46b34edde23370a0a21596e2f4071",
+    "semantic_hash": "f1e46b34edde23370a0a21596e2f4071"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\generated\\schema.d.ts": {
+    "mtime": 1796040858.9617572,
+    "ast_hash": "a52bbc13b9266b1399f170465a3275a6",
+    "semantic_hash": "a52bbc13b9266b1399f170465a3275a6"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\react\\index.test.ts": {
+    "mtime": 1796040925.0133705,
+    "ast_hash": "1a0a6d50e1b1f4e41ffc96ca5a66ec0e",
+    "semantic_hash": "1a0a6d50e1b1f4e41ffc96ca5a66ec0e"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\react\\index.ts": {
+    "mtime": 1796040885.8582797,
+    "ast_hash": "b4c68f7b62863557fe9832a9eb0628b7",
+    "semantic_hash": "b4c68f7b62863557fe9832a9eb0628b7"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\transport\\http-client.test.ts": {
+    "mtime": 1796041012.411916,
+    "ast_hash": "72b7f1c7de4a7f2fdac415a190a68d9b",
+    "semantic_hash": "72b7f1c7de4a7f2fdac415a190a68d9b"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\transport\\http-client.ts": {
+    "mtime": 1796041091.7292683,
+    "ast_hash": "2ee3f2aa319f0ebdf2b06274ffea0cd6",
+    "semantic_hash": "2ee3f2aa319f0ebdf2b06274ffea0cd6"
+  },
+  "D:\\storage management\\frontend\\packages\\erp-sdk\\src\\transport\\problem-details.ts": {
+    "mtime": 1796040845.120613,
+    "ast_hash": "823af585bbb7f50bc86d9abe0f91e595",
+    "semantic_hash": "823af585bbb7f50bc86d9abe0f91e595"
+  },
+  "D:\\storage management\\AGENTS.md": {
+    "mtime": 1796040775.011945,
+    "ast_hash": "9d44cfc379c0c5cc116160b4c96d3004",
+    "semantic_hash": "9d44cfc379c0c5cc116160b4c96d3004"
+  },
+  "D:\\storage management\\GLOSSARY.md": {
+    "mtime": 1795977615.2414467,
+    "ast_hash": "03b8f5e836a3df4fed8788678fd7e3e8",
+    "semantic_hash": "03b8f5e836a3df4fed8788678fd7e3e8"
+  },
+  "D:\\storage management\\PRD.md": {
+    "mtime": 1796036923.5398247,
+    "ast_hash": "c8c08c9353d30ea1b5ef8a9e376632a4",
+    "semantic_hash": "c8c08c9353d30ea1b5ef8a9e376632a4"
+  },
+  "D:\\storage management\\README.md": {
+    "mtime": 1795980879.7146866,
+    "ast_hash": "48cf71a73647a6f154b0c480536bff14",
+    "semantic_hash": "48cf71a73647a6f154b0c480536bff14"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\spec.md": {
+    "mtime": 1796038173.4890575,
+    "ast_hash": "54f4263f1ad18cc287bac86155c8c778",
+    "semantic_hash": "54f4263f1ad18cc287bac86155c8c778"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\01-solution-bootstrap-isolation-and-openapi.md": {
+    "mtime": 1796040650.780066,
+    "ast_hash": "75d09d45a47fc4990f0b4e41e1d3ec07",
+    "semantic_hash": "75d09d45a47fc4990f0b4e41e1d3ec07"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\02-system-settings-clock-and-bootstrap.md": {
+    "mtime": 1796040650.780066,
+    "ast_hash": "5abc8efae5576bbf3be650ba4b459489",
+    "semantic_hash": "5abc8efae5576bbf3be650ba4b459489"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\03-problem-details-and-idempotency-filter.md": {
+    "mtime": 1796040650.7810664,
+    "ast_hash": "4b67f9d8a7ed232740033e72e42e5d52",
+    "semantic_hash": "4b67f9d8a7ed232740033e72e42e5d52"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\04-units-vertical-slice-and-normalizer.md": {
+    "mtime": 1796040650.7820673,
+    "ast_hash": "8dab3bba57ef4c6baa0a81a71b64806a",
+    "semantic_hash": "8dab3bba57ef4c6baa0a81a71b64806a"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\05-deploy-template-and-backup-skeleton.md": {
+    "mtime": 1796040650.7820673,
+    "ast_hash": "5aa7c24373fa2c33eb14e1eca22aa9fd",
+    "semantic_hash": "5aa7c24373fa2c33eb14e1eca22aa9fd"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-backend\\issues\\06-live-openapi-seam-and-exit-gate.md": {
+    "mtime": 1796040650.783065,
+    "ast_hash": "1943b47ddb98a5ec183b8220231c6ad0",
+    "semantic_hash": "1943b47ddb98a5ec183b8220231c6ad0"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\spec.md": {
+    "mtime": 1796032686.4099958,
+    "ast_hash": "6b6283e913700a089cb50242414f495e",
+    "semantic_hash": "6b6283e913700a089cb50242414f495e"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\01-workspace-and-guardrails.md": {
+    "mtime": 1796035404.9956183,
+    "ast_hash": "b79f337081748da43b730d94bbbffd4c",
+    "semantic_hash": "b79f337081748da43b730d94bbbffd4c"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\02-sdk-transport-and-contract-mocks.md": {
+    "mtime": 1796041173.0931718,
+    "ast_hash": "44ccf60440b4c0a04bc72ab1f9020a8d",
+    "semantic_hash": "44ccf60440b4c0a04bc72ab1f9020a8d"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\03-locked-rtl-ui-kit-and-gallery.md": {
+    "mtime": 1796041653.5238473,
+    "ast_hash": "c8f6b2f7e75e16888c19d0f7a0e12b76",
+    "semantic_hash": "c8f6b2f7e75e16888c19d0f7a0e12b76"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\04-adaptive-tablet-shell-and-bootstrap.md": {
+    "mtime": 1796033882.9316285,
+    "ast_hash": "28bdae71850246e88eebfa82944d5df3",
+    "semantic_hash": "28bdae71850246e88eebfa82944d5df3"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\05-units-vertical-slice-and-tablet-e2e.md": {
+    "mtime": 1796033884.066583,
+    "ast_hash": "89fc31eb295af6107e5c3f8d66f5b0df",
+    "semantic_hash": "89fc31eb295af6107e5c3f8d66f5b0df"
+  },
+  "D:\\storage management\\.scratch\\milestone-1-frontend\\issues\\06-live-api-seam-and-done-gate.md": {
+    "mtime": 1796033885.2223642,
+    "ast_hash": "ef1b3345c9f136152e1e30d8947e3312",
+    "semantic_hash": "ef1b3345c9f136152e1e30d8947e3312"
+  },
+  "D:\\storage management\\.scratch\\project-roadmap\\spec.md": {
+    "mtime": 1796035994.8027833,
+    "ast_hash": "47a3d96a91b1ab117bfd0289bc6fedb3",
+    "semantic_hash": "47a3d96a91b1ab117bfd0289bc6fedb3"
+  },
+  "D:\\storage management\\backend\\docker-compose.dev.yml": {
+    "mtime": 1796040650.7942028,
+    "ast_hash": "4d58b5d1ce462bb4837e67447d9e3c46",
+    "semantic_hash": "4d58b5d1ce462bb4837e67447d9e3c46"
+  },
+  "D:\\storage management\\docs\\adr\\0001-single-tenant-install-per-customer.md": {
+    "mtime": 1795977615.2443807,
+    "ast_hash": "542a79cf8fb5d76325b3fd625ee0f636",
+    "semantic_hash": "542a79cf8fb5d76325b3fd625ee0f636"
+  },
+  "D:\\storage management\\docs\\adr\\0002-code-first-migrations-from-3nf-design.md": {
+    "mtime": 1795977615.2449389,
+    "ast_hash": "b8608682d0558ca16698ab5d3eac4f2e",
+    "semantic_hash": "b8608682d0558ca16698ab5d3eac4f2e"
+  },
+  "D:\\storage management\\docs\\adr\\0003-two-projects-no-repository-no-mediator.md": {
+    "mtime": 1795977615.2454937,
+    "ast_hash": "f416f144eca0f12b4c3ee6928576292f",
+    "semantic_hash": "f416f144eca0f12b4c3ee6928576292f"
+  },
+  "D:\\storage management\\docs\\adr\\0004-stock-movements-ledger-is-source-of-truth.md": {
+    "mtime": 1796035994.8052366,
+    "ast_hash": "c1291efa5ccefd07d87c4bca45195fc9",
+    "semantic_hash": "c1291efa5ccefd07d87c4bca45195fc9"
+  },
+  "D:\\storage management\\docs\\adr\\0005-erp-sdk-separate-package-from-day-one.md": {
+    "mtime": 1795977615.247146,
+    "ast_hash": "7c80596ac524a3896bb0dd163c62fb8f",
+    "semantic_hash": "7c80596ac524a3896bb0dd163c62fb8f"
+  },
+  "D:\\storage management\\docs\\adr\\0006-lightweight-concurrency.md": {
+    "mtime": 1795977615.2554598,
+    "ast_hash": "a7dbe98eb53115cca9f9e609053b3405",
+    "semantic_hash": "a7dbe98eb53115cca9f9e609053b3405"
+  },
+  "D:\\storage management\\docs\\adr\\0007-locked-ui-patterns-inside-app-no-shared-ui-package.md": {
+    "mtime": 1795979881.1667166,
+    "ast_hash": "48aceb1924f74e2481b826fb8cdebcfa",
+    "semantic_hash": "48aceb1924f74e2481b826fb8cdebcfa"
+  },
+  "D:\\storage management\\docs\\agents\\domain.md": {
+    "mtime": 1795977615.2554598,
+    "ast_hash": "760f48759c5983c47d09d9ae6cb77620",
+    "semantic_hash": "760f48759c5983c47d09d9ae6cb77620"
+  },
+  "D:\\storage management\\docs\\agents\\issue-tracker.md": {
+    "mtime": 1795977615.2554598,
+    "ast_hash": "ceddf48df475b84270995d04e6f55642",
+    "semantic_hash": "ceddf48df475b84270995d04e6f55642"
+  },
+  "D:\\storage management\\docs\\architecture\\backend-blueprint.md": {
+    "mtime": 1796038808.2024798,
+    "ast_hash": "e676f7349a360ae70f68b5892f755883",
+    "semantic_hash": "e676f7349a360ae70f68b5892f755883"
+  },
+  "D:\\storage management\\docs\\architecture\\backend-roadmap.md": {
+    "mtime": 1796040650.7957625,
+    "ast_hash": "efdbb6ffbc92f0a9f29dd5bb3a6a76ae",
+    "semantic_hash": "efdbb6ffbc92f0a9f29dd5bb3a6a76ae"
+  },
+  "D:\\storage management\\docs\\architecture\\database-schema-3nf.md": {
+    "mtime": 1796040650.7962916,
+    "ast_hash": "7033dd31d701cbcb983a36b23b5f8caf",
+    "semantic_hash": "7033dd31d701cbcb983a36b23b5f8caf"
+  },
+  "D:\\storage management\\docs\\architecture\\frontend-blueprint.md": {
+    "mtime": 1796038808.2035158,
+    "ast_hash": "d8ce99b5ef19be97122aeb1bdb50f4ad",
+    "semantic_hash": "d8ce99b5ef19be97122aeb1bdb50f4ad"
+  },
+  "D:\\storage management\\docs\\architecture\\frontend-roadmap.md": {
+    "mtime": 1796035783.9807856,
+    "ast_hash": "d05ebef004a96ebd36da5bf2108f400a",
+    "semantic_hash": "d05ebef004a96ebd36da5bf2108f400a"
+  },
+  "D:\\storage management\\docs\\architecture\\screen-map.md": {
+    "mtime": 1796034850.064958,
+    "ast_hash": "842b2ec74c1fe982b4fe81304cdcdc59",
+    "semantic_hash": "842b2ec74c1fe982b4fe81304cdcdc59"
+  },
+  "D:\\storage management\\docs\\architecture\\unified-roadmap.md": {
+    "mtime": 1796038173.492735,
+    "ast_hash": "5d43ca3b46747049e144af5934b47af7",
+    "semantic_hash": "5d43ca3b46747049e144af5934b47af7"
+  },
+  "D:\\storage management\\frontend\\pnpm-workspace.yaml": {
+    "mtime": 1796035265.3428783,
+    "ast_hash": "3ad88414113d13e0383e8df11efba004",
+    "semantic_hash": "3ad88414113d13e0383e8df11efba004"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\index.html": {
+    "mtime": 1796035117.7816155,
+    "ast_hash": "43332f0133c4f688268f00d86d09903e",
+    "semantic_hash": "43332f0133c4f688268f00d86d09903e"
+  },
+  "D:\\storage management\\\u0648\u062b\u064a\u0642\u0629_\u0627\u0644\u0645\u062a\u0637\u0644\u0628\u0627\u062a_\u0627\u0644\u0646\u0647\u0627\u0626\u064a\u0629_\u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629_\u0627\u0644\u0642\u0635\u0631_\u0627\u0644\u0634\u0631\u0642\u064a.pdf": {
+    "mtime": 1795977615.2670374,
+    "ast_hash": "acb54a2687917c18e8acc2935109da81",
+    "semantic_hash": "acb54a2687917c18e8acc2935109da81"
+  },
+  "D:\\storage management\\frontend\\apps\\qasr-pwa\\public\\pwa-icon.svg": {
+    "mtime": 1796035118.819135,
+    "ast_hash": "72fb84aa5c9d21d6e442d5beed16935b",
+    "semantic_hash": "72fb84aa5c9d21d6e442d5beed16935b"
+  }
+}

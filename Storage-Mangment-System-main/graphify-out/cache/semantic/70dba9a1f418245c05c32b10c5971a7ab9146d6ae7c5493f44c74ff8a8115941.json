@@ -1,0 +1,1 @@
+{"nodes": [{"id": "erp_sdk_create_sdk", "label": "createErpSdk Headless Client Factory", "file_type": "code", "source_file": "frontend/packages/erp-sdk/src/index.ts", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

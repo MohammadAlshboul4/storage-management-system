@@ -1,0 +1,31 @@
+{
+  "name": "storage-management-frontend",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @erp/qasr-pwa dev",
+    "build": "pnpm --filter @erp/sdk build && pnpm --filter @erp/qasr-pwa build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "knip": "knip",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter @erp/qasr-pwa test:e2e",
+    "gen:api": "openapi-typescript http://localhost:5000/openapi/v1.json -o packages/erp-sdk/src/generated/schema.d.ts",
+    "gen:api:stub": "openapi-typescript packages/erp-sdk/openapi/m1-contract.json -o packages/erp-sdk/src/generated/schema.d.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "knip": "^5.46.0",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1"
+  }
+}

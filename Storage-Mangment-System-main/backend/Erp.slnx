@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Erp.Api/Erp.Api.csproj" />
+  <Project Path="Erp.Core/Erp.Core.csproj" />
+  <Project Path="Erp.Tests/Erp.Tests.csproj" />
+</Solution>
